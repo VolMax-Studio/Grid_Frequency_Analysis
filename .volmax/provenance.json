@@ -1,0 +1,25 @@
+{
+  "baseline_commit": "3087750d652526c26b16cb8ca30fe95f5f2fbce3",
+  "baseline_tree": "bde3cdb21dc6359f256723c5676be0dbb6de9d35",
+  "behavior": {
+    "callbacks": false,
+    "executable": false,
+    "network_calls": false,
+    "telemetry": false
+  },
+  "canonical_url": "https://github.com/VolMax-Studio/Grid_Frequency_Analysis",
+  "default_branch_at_recording": "main",
+  "license": {
+    "detected_spdx": null,
+    "files": [],
+    "note": "This provenance record does not grant or alter license rights."
+  },
+  "owner": "VolMax-Studio",
+  "record_id": "urn:volmax:github:VolMax-Studio/Grid_Frequency_Analysis:3087750d652526c26b16cb8ca30fe95f5f2fbce3",
+  "record_type": "volmax.repository-provenance",
+  "record_version": 1,
+  "recorded_at": "2026-10-08T19:21:55+00:00",
+  "repository": "VolMax-Studio/Grid_Frequency_Analysis",
+  "schema": "urn:volmax:provenance:v1",
+  "scope": "Repository identity and baseline commit only; historical tags, releases, evidence, authorship, and existing file bytes are unchanged."
+}
